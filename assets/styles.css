@@ -1,0 +1,101 @@
+/* AI Debate Arena — simple, readable layout */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg: #f8fafc;
+    --panel: #ffffff;
+    --border: #e2e8f0;
+    --text: #1e293b;
+    --muted: #64748b;
+    --primary: #2563eb;
+    --alpha: #0ea5e9;
+    --beta: #e11d48;
+}
+
+.stApp {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+}
+
+.arena-header {
+    text-align: center;
+    padding: 0.75rem 0 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.arena-header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0;
+}
+
+.arena-header p {
+    color: var(--muted);
+    font-size: 1rem;
+    margin: 0.35rem 0 0;
+}
+
+.agent-alpha-card {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--alpha);
+    background: var(--panel);
+    border-radius: 10px;
+    padding: 0.75rem;
+}
+
+.agent-beta-card {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--beta);
+    background: var(--panel);
+    border-radius: 10px;
+    padding: 0.75rem;
+}
+
+.thought-block,
+.evidence-block,
+.response-block,
+.reflection-block {
+    background: #f1f5f9;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.75rem;
+    margin: 0.25rem 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.phase-timeline {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin: 0.25rem 0;
+}
+
+.winner-banner {
+    margin: 1rem 0;
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--panel);
+}
+
+.stButton > button[kind="primary"] {
+    background: var(--primary) !important;
+    border: none !important;
+    color: #fff !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+}
+
+div[data-testid="stSidebar"] {
+    background: var(--panel);
+    border-right: 1px solid var(--border);
+}
+
+div[data-testid="stExpander"] {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
